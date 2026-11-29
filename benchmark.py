@@ -1,12 +1,5 @@
 
 
-
-def prepare_benchmark(df: pd.DataFrame) -> pd.DataFrame:
-    result = df.copy()
-
-    result["tokens_per_second"] = np.round(
-
-        2,
     )
     result = result.rename(
         columns={
