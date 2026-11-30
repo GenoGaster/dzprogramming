@@ -1,15 +1,7 @@
 
 
     )
-    result = result.rename(
-        columns={
-            "input_tokens": "prompt_tokens",
-            "output_tokens": "completion_tokens",
-        }
-    )
-    result["total_tokens"] = (
-        result["pro_tokens"] + result["completion_tokens"]
-    )
+    res
     result = result.drop(
         columns=["prompt_tokens", "completion_tokens"]
     )
