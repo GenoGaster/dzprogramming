@@ -2,11 +2,7 @@
 
     )
     res
-    result = result.drop(
-        columns=["prompt_tokens", "completion_tokens"]
-    )
-    result = result.sort_values("total_tokens")
-    return result
+
 
 
 if __name__ == "__main__":
