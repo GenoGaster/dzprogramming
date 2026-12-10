@@ -1,5 +1,5 @@
 
-		if (last >= 2 && last <= 4)
+		if (la 2 && last <= 4)
 		{
 			return "рубля";
 		}
