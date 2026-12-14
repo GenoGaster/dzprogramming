@@ -4,13 +4,6 @@ namespace Rectangles;
 
 public static class RectanglesTask
 {
-    // Пересекаются ли два прямоугольник
-    public static bool AreIntersected(Rectangle r1, Rectangle r2)
-    {
-        // так можно обратиться к координатам левого верхнего угла первого прямоугольника: r1.Left, r1.Top
-        return true;
-    }
-
     // Площадь пересечения прямоугольников
     public static int IntersectionSquare(Rectangle r1, Rectangle r2)
     {
