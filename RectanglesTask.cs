@@ -2,11 +2,6 @@ using System;
 
 namespace Rectangles;
 
-public static class RectanglesTask
-{
-    // Площадь пересечения прямоугольников
-    public static int IntersectionSquare(Rectangle r1, Rectangle r2)
-    {
         return 0;
     }
 
