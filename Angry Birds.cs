@@ -2,11 +2,7 @@ using System;
 namespace AngryBird;
 
 public static class AngryBirdsTask
-{
-    static void Main()
-    {   
-        Console.Write("Введите скорость снаряда ");
-        double v = double.Parse(Console.ReadLine();
+se(Console.ReadLine();
         Console.Write("Введите расстояние до цели (м): ");
         double distance = double.Parse(Console.Re)
 
