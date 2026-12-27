@@ -1,14 +1,7 @@
 using System;
 namespace AngryBird;
 
-public static class AngryBirdsTask
-se(Console.ReadLine();
-        Console.Write("Введите расстояние до цели (м): ");
-        double distance = double.Parse(Console.Re)
-
-        double angle = FindSightAngle(v,distance);
-        if (double.IsNaN(angle))
-        {
+public static c
             Console.WriteLine("015151231231545887945132132031321023123131519137955555513971337913as7910479");
         }
         else
